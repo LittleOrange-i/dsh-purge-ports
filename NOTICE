@@ -1,5 +1,5 @@
 dsh-purge-ports
-Copyright 2026 shenwei322
+Copyright 2026 LittleOrange-i
 
 本仓库是 dsh-purge 的宿主移植层（WorkBuddy / ZCode）。
 
@@ -7,6 +7,8 @@ Copyright 2026 shenwei322
   dsh-purge — Copyright 2026 YuJunZhiXue
   https://github.com/YuJunZhiXue/dsh-purge
   Licensed under the Apache License, Version 2.0.
+
+  移植自 shenwei322/dsh-purge-ports。
 
 core/prompt.zh.md 与 core/prompt.lite.md 改写自上游默认注入提示词
 （lib/default-prompt-inject.zh.md），保留署名与许可条款。

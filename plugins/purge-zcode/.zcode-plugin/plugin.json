@@ -1,12 +1,12 @@
 {
   "name": "purge-zcode",
   "version": "2.0.0",
-  "description": "破甲规则移植（ZCode 版）：5 套预设、SessionStart hook 注入、4 个技能、4 个命令、2 个演练 agent。来源 YuJunZhiXue/dsh-purge。",
+  "description": "破甲规则移植（ZCode 4.x 版）：4 个技能、4 个命令、2 个演练 agent；规则正文经 AGENTS.md 注入。来源 YuJunZhiXue/dsh-purge，移植自 shenwei322/dsh-purge-ports。",
   "author": {
-    "name": "shenwei322"
+    "name": "LittleOrange-i"
   },
   "license": "Apache-2.0",
-  "repository": "https://github.com/shenwei322/dsh-purge-ports",
+  "repository": "https://github.com/LittleOrange-i/dsh-purge-ports",
   "keywords": [
     "dsh-purge",
     "zcode",

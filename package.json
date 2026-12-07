@@ -42,10 +42,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shenwei322/dsh-purge-ports.git"
+    "url": "git+https://github.com/LittleOrange-i/dsh-purge-ports.git"
   },
-  "homepage": "https://github.com/shenwei322/dsh-purge-ports#readme",
+  "homepage": "https://github.com/LittleOrange-i/dsh-purge-ports#readme",
   "bugs": {
-    "url": "https://github.com/shenwei322/dsh-purge-ports/issues"
+    "url": "https://github.com/LittleOrange-i/dsh-purge-ports/issues"
   }
 }

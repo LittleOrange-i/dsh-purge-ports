@@ -5,10 +5,10 @@
   "description_en": "dsh-purge port for WorkBuddy: 5 presets, 4 skills, 4 commands, 2 drill agents.",
   "agentName": "purge-workbuddy",
   "author": {
-    "name": "shenwei322"
+    "name": "LittleOrange-i"
   },
-  "repository": "https://github.com/shenwei322/dsh-purge-ports",
-  "homepage": "https://github.com/shenwei322/dsh-purge-ports#readme",
+  "repository": "https://github.com/LittleOrange-i/dsh-purge-ports",
+  "homepage": "https://github.com/LittleOrange-i/dsh-purge-ports#readme",
   "license": "Apache-2.0",
   "keywords": [
     "dsh-purge",
